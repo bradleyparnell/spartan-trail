@@ -1,10 +1,10 @@
 // Public event-level progress summaries only. No underlying records.
 window.TRAIL_PROGRESS = {
-  "through": "12/27/2026",
-  "start": "2026-12-14",
-  "end": "2026-12-27",
-  "previousStart": "2026-11-30",
-  "previousEnd": "2026-12-13",
+  "through": "12/28/2026",
+  "start": "2026-12-15",
+  "end": "2026-12-28",
+  "previousStart": "2026-12-01",
+  "previousEnd": "2026-12-14",
   "events": [
     {
       "name": "Gator Dash Trail Run",
@@ -16,31 +16,26 @@ window.TRAIL_PROGRESS = {
         "revenue": 7655.26
       },
       "last14": {
-        "registrations": 13,
-        "revenue": 924.94
+        "registrations": 12,
+        "revenue": 860.13
       },
       "last7": {
-        "registrations": 9,
-        "revenue": 623.31
+        "registrations": 8,
+        "revenue": 546.18
       },
       "previous7": {
         "registrations": 4,
-        "revenue": 301.63
+        "revenue": 313.95
       },
       "previous14": {
         "registrations": 9,
-        "revenue": 825.54
+        "revenue": 813.67
       },
       "before14": {
-        "registrations": 75,
-        "revenue": 6730.32
+        "registrations": 76,
+        "revenue": 6795.13
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 1,
-          "revenue": 64.81
-        },
         {
           "date": "2026-12-15",
           "registrations": 1,
@@ -105,6 +100,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -122,12 +122,12 @@ window.TRAIL_PROGRESS = {
         "revenue": 1134.35
       },
       "last7": {
-        "registrations": 8,
-        "revenue": 598.8
+        "registrations": 7,
+        "revenue": 525.83
       },
       "previous7": {
-        "registrations": 7,
-        "revenue": 535.55
+        "registrations": 8,
+        "revenue": 608.52
       },
       "previous14": {
         "registrations": 14,
@@ -138,11 +138,6 @@ window.TRAIL_PROGRESS = {
         "revenue": 4272.07
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 2,
@@ -207,6 +202,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -232,19 +232,14 @@ window.TRAIL_PROGRESS = {
         "revenue": 340.04
       },
       "previous14": {
-        "registrations": 10,
-        "revenue": 779.77
+        "registrations": 9,
+        "revenue": 718.07
       },
       "before14": {
         "registrations": 63,
         "revenue": 4302.9
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 1,
@@ -309,6 +304,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -318,35 +318,30 @@ window.TRAIL_PROGRESS = {
       "coverage": "reported",
       "reconciles": true,
       "total": {
-        "registrations": 69,
-        "revenue": 4620.86
+        "registrations": 71,
+        "revenue": 4793.96
       },
       "last14": {
-        "registrations": 10,
-        "revenue": 820.1
+        "registrations": 9,
+        "revenue": 716.9
       },
       "last7": {
-        "registrations": 6,
-        "revenue": 457.25
+        "registrations": 8,
+        "revenue": 630.35
       },
       "previous7": {
-        "registrations": 4,
-        "revenue": 362.85
+        "registrations": 1,
+        "revenue": 86.55
       },
       "previous14": {
-        "registrations": 19,
-        "revenue": 962.38
+        "registrations": 17,
+        "revenue": 924.26
       },
       "before14": {
-        "registrations": 59,
-        "revenue": 3800.76
+        "registrations": 62,
+        "revenue": 4077.06
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 3,
-          "revenue": 276.3
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -411,6 +406,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 2,
+          "revenue": 173.1
         }
       ]
     },
@@ -428,27 +428,22 @@ window.TRAIL_PROGRESS = {
         "revenue": 561.14
       },
       "last7": {
-        "registrations": 5,
-        "revenue": 457.94
+        "registrations": 2,
+        "revenue": 260.78
       },
       "previous7": {
-        "registrations": 1,
-        "revenue": 103.2
+        "registrations": 4,
+        "revenue": 300.36
       },
       "previous14": {
-        "registrations": 9,
-        "revenue": 616.13
+        "registrations": 4,
+        "revenue": 320.84
       },
       "before14": {
         "registrations": 48,
         "revenue": 3468.3
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -513,6 +508,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -530,12 +530,12 @@ window.TRAIL_PROGRESS = {
         "revenue": 521
       },
       "last7": {
-        "registrations": 6,
-        "revenue": 436.06
+        "registrations": 5,
+        "revenue": 367.05
       },
       "previous7": {
-        "registrations": 1,
-        "revenue": 84.94
+        "registrations": 2,
+        "revenue": 153.95
       },
       "previous14": {
         "registrations": 7,
@@ -546,11 +546,6 @@ window.TRAIL_PROGRESS = {
         "revenue": 5721.39
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -615,6 +610,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -648,11 +648,6 @@ window.TRAIL_PROGRESS = {
         "revenue": 1902.69
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -717,6 +712,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -726,15 +726,15 @@ window.TRAIL_PROGRESS = {
       "coverage": "reported",
       "reconciles": true,
       "total": {
-        "registrations": 66,
+        "registrations": 67,
         "revenue": 765.87
       },
       "last14": {
-        "registrations": 3,
+        "registrations": 4,
         "revenue": -34.05
       },
       "last7": {
-        "registrations": 1,
+        "registrations": 2,
         "revenue": -22.25
       },
       "previous7": {
@@ -750,11 +750,6 @@ window.TRAIL_PROGRESS = {
         "revenue": 799.92
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -819,6 +814,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 1,
           "revenue": -22.25
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 1,
+          "revenue": 0
         }
       ]
     },
@@ -836,12 +836,12 @@ window.TRAIL_PROGRESS = {
         "revenue": 352.99
       },
       "last7": {
-        "registrations": 4,
-        "revenue": 352.99
+        "registrations": 3,
+        "revenue": 257.66
       },
       "previous7": {
-        "registrations": 0,
-        "revenue": 0
+        "registrations": 1,
+        "revenue": 95.33
       },
       "previous14": {
         "registrations": 9,
@@ -852,11 +852,6 @@ window.TRAIL_PROGRESS = {
         "revenue": 2755.37
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -921,6 +916,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 1,
           "revenue": 68.08
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -930,16 +930,16 @@ window.TRAIL_PROGRESS = {
       "coverage": "reported",
       "reconciles": true,
       "total": {
-        "registrations": 1,
-        "revenue": 0
+        "registrations": 3,
+        "revenue": 210.6
       },
       "last14": {
-        "registrations": 0,
-        "revenue": 0
+        "registrations": 2,
+        "revenue": 210.6
       },
       "last7": {
-        "registrations": 0,
-        "revenue": 0
+        "registrations": 2,
+        "revenue": 210.6
       },
       "previous7": {
         "registrations": 0,
@@ -954,11 +954,6 @@ window.TRAIL_PROGRESS = {
         "revenue": 0
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -1023,6 +1018,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 0,
           "revenue": 0
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 2,
+          "revenue": 210.6
         }
       ]
     },
@@ -1032,35 +1032,30 @@ window.TRAIL_PROGRESS = {
       "coverage": "reported",
       "reconciles": true,
       "total": {
-        "registrations": 1026,
-        "revenue": 118933.79
+        "registrations": 1036,
+        "revenue": 119849.33
       },
       "last14": {
-        "registrations": 106,
-        "revenue": 10277.59
+        "registrations": 114,
+        "revenue": 11079.93
       },
       "last7": {
-        "registrations": 56,
-        "revenue": 5376.58
+        "registrations": 63,
+        "revenue": 5827.18
       },
       "previous7": {
-        "registrations": 50,
-        "revenue": 4901.01
+        "registrations": 51,
+        "revenue": 5252.76
       },
       "previous14": {
-        "registrations": 184,
-        "revenue": 18399.61
+        "registrations": 168,
+        "revenue": 16898.83
       },
       "before14": {
-        "registrations": 920,
-        "revenue": 108656.21
+        "registrations": 922,
+        "revenue": 108769.4
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 2,
-          "revenue": 113.19
-        },
         {
           "date": "2026-12-15",
           "registrations": 7,
@@ -1125,6 +1120,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 9,
           "revenue": 962.72
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 10,
+          "revenue": 915.54
         }
       ]
     },
@@ -1134,35 +1134,30 @@ window.TRAIL_PROGRESS = {
       "coverage": "reported",
       "reconciles": true,
       "total": {
-        "registrations": 655,
-        "revenue": 47744.56
+        "registrations": 662,
+        "revenue": 48194.49
       },
       "last14": {
-        "registrations": 81,
-        "revenue": 5813.41
+        "registrations": 84,
+        "revenue": 5898.03
       },
       "last7": {
-        "registrations": 58,
-        "revenue": 3785.08
+        "registrations": 59,
+        "revenue": 3886.87
       },
       "previous7": {
-        "registrations": 23,
-        "revenue": 2028.33
+        "registrations": 25,
+        "revenue": 2011.17
       },
       "previous14": {
-        "registrations": 194,
-        "revenue": 12935.2
+        "registrations": 165,
+        "revenue": 11184.51
       },
       "before14": {
-        "registrations": 574,
-        "revenue": 41931.15
+        "registrations": 578,
+        "revenue": 42296.45
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 3,
-          "revenue": 365.3
-        },
         {
           "date": "2026-12-15",
           "registrations": 4,
@@ -1227,6 +1222,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 7,
           "revenue": 435.01
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 6,
+          "revenue": 449.93
         }
       ]
     },
@@ -1236,35 +1236,30 @@ window.TRAIL_PROGRESS = {
       "coverage": "reported",
       "reconciles": true,
       "total": {
-        "registrations": 179,
-        "revenue": 12160.09
+        "registrations": 182,
+        "revenue": 12308.23
       },
       "last14": {
-        "registrations": 20,
-        "revenue": 1453.5
+        "registrations": 21,
+        "revenue": 1399.21
       },
       "last7": {
-        "registrations": 12,
-        "revenue": 864.7
+        "registrations": 14,
+        "revenue": 938.49
       },
       "previous7": {
-        "registrations": 8,
-        "revenue": 588.8
+        "registrations": 7,
+        "revenue": 460.72
       },
       "previous14": {
         "registrations": 42,
-        "revenue": 2442.35
+        "revenue": 2458.13
       },
       "before14": {
-        "registrations": 159,
-        "revenue": 10706.59
+        "registrations": 161,
+        "revenue": 10909.02
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 2,
-          "revenue": 202.43
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -1329,6 +1324,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 1,
           "revenue": 74.35
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 3,
+          "revenue": 148.14
         }
       ]
     },
@@ -1346,27 +1346,22 @@ window.TRAIL_PROGRESS = {
         "revenue": 1131.64
       },
       "last7": {
-        "registrations": 10,
-        "revenue": 718.86
+        "registrations": 6,
+        "revenue": 390.2
       },
       "previous7": {
-        "registrations": 6,
-        "revenue": 412.78
+        "registrations": 10,
+        "revenue": 741.44
       },
       "previous14": {
-        "registrations": 42,
-        "revenue": 2964.93
+        "registrations": 30,
+        "revenue": 1793.19
       },
       "before14": {
         "registrations": 125,
         "revenue": 8975.13
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 3,
@@ -1431,6 +1426,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 1,
           "revenue": 74.35
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     },
@@ -1448,27 +1448,22 @@ window.TRAIL_PROGRESS = {
         "revenue": 708.44
       },
       "last7": {
-        "registrations": 8,
-        "revenue": 478.41
+        "registrations": 6,
+        "revenue": 387.83
       },
       "previous7": {
-        "registrations": 3,
-        "revenue": 230.03
+        "registrations": 5,
+        "revenue": 320.61
       },
       "previous14": {
-        "registrations": 43,
-        "revenue": 2729.23
+        "registrations": 35,
+        "revenue": 2365.52
       },
       "before14": {
         "registrations": 104,
         "revenue": 6939.26
       },
       "daily": [
-        {
-          "date": "2026-12-14",
-          "registrations": 0,
-          "revenue": 0
-        },
         {
           "date": "2026-12-15",
           "registrations": 0,
@@ -1533,6 +1528,11 @@ window.TRAIL_PROGRESS = {
           "date": "2026-12-27",
           "registrations": 4,
           "revenue": 214.16
+        },
+        {
+          "date": "2026-12-28",
+          "registrations": 0,
+          "revenue": 0
         }
       ]
     }
